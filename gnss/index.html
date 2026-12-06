@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GNSS 射频与抗干扰 · ycgi 技术支持中心</title>
+<meta name="description" content="GNSS 频段射频器件测试报告：双频分路模块插入损耗、端口隔离与频响判读。">
+<style>
+:root{
+  --ink:#1a1d21; --ink2:#4a5158; --ink3:#7b848d;
+  --line:#d8dde3; --line2:#eaeef2;
+  --bg:#f4f5f7; --paper:#fff;
+  --acc:#0f5ba8; --ok:#1a7f4b; --okbg:#eef7f1;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-top:13px;padding-bottom:13px;
+  font-size:12.5px;color:var(--ink3)}
+.top a{color:var(--ink3)}
+.top a:hover{color:var(--acc)}
+.top .sep{color:#c3cad2}
+
+main{padding:34px 0 0}
+.crumbline{font-size:12px;color:var(--ink3);letter-spacing:.3px}
+h1{margin:8px 0 0;font-size:24px;letter-spacing:.2px}
+.lead{margin:10px 0 0;color:var(--ink2);max-width:660px;font-size:14px}
+
+.list{margin:28px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.item{display:block;padding:18px 22px;border-bottom:1px solid var(--line2);color:inherit;
+  transition:background .15s}
+.item:last-child{border-bottom:none}
+.item:hover{background:#fafbfd}
+.item .row1{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.item h2{margin:0;font-size:15.5px;letter-spacing:.2px;font-weight:600}
+.item .no{font:11.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink3);
+  letter-spacing:.4px;border:1px solid var(--line);border-radius:2px;padding:3px 6px}
+.chip{display:inline-block;padding:2px 9px;border-radius:3px;font-size:11.5px;font-weight:600;
+  letter-spacing:.6px;background:var(--okbg);color:var(--ok);border:1px solid #cbe5d6}
+.item p{margin:7px 0 0;font-size:13px;color:var(--ink2)}
+.item .row2{margin-top:9px;font-size:12px;color:var(--ink3);display:flex;gap:18px;flex-wrap:wrap}
+.item .row2 b{color:var(--ink2);font-weight:600}
+
+.empty{margin:28px 0 0;background:var(--paper);border:1px dashed var(--line);border-radius:3px;
+  padding:26px 24px;color:var(--ink2);font-size:14px}
+
+footer{margin-top:44px;padding:22px 0 40px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink3)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:760px){h1{font-size:21px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/">技术支持中心</a><span class="sep">/</span><span>GNSS 射频与抗干扰</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumbline">分区 /gnss</div>
+  <h1>GNSS 射频与抗干扰</h1>
+  <p class="lead">GNSS 接收链路中的无源器件与前端模块实测记录，含插损、隔离、带内平坦度与频响判读，用于器件准入与整机噪声系数核算。</p>
+
+  <div class="list">
+    <a class="item" href="/gnss/dip-001.html">
+      <div class="row1">
+        <h2>GNSS 双频分路模块 插入损耗与端口隔离度测试报告</h2>
+        <span class="no">GNSS-DIP-RF-001</span>
+        <span class="chip">合格</span>
+      </div>
+      <p>1.2 GHz / 1.5 GHz 无源 LC 分路器，单端口激励 + 50 Ω 端接法，1.100–1.650 GHz 扫频，九项指标全项判定。</p>
+      <div class="row2">
+        <span>Rev. C</span>
+        <span>2026-12-04</span>
+        <span>插损 <b>4.16 / 4.50 dB</b></span>
+        <span>隔离 <b>43.7 dB</b></span>
+      </div>
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ycgi · 技术支持中心</span>
+    <span><a href="/">返回首页</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ycgi 技术支持中心 · help.ycgi.top</title>
+<meta name="description" content="ycgi 技术支持中心：GNSS 射频测试报告、模块产品文档。按 /gnss、/mp 等子路径分区访问。">
+<style>
+:root{
+  --ink:#1a1d21; --ink2:#4a5158; --ink3:#7b848d;
+  --line:#d8dde3; --line2:#eaeef2;
+  --bg:#f4f5f7; --paper:#fff;
+  --acc:#0f5ba8; --ok:#1a7f4b; --okbg:#eef7f1;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;
+  gap:20px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:38px;border-radius:3px;background:var(--ink);color:#fff;
+  font-size:12px;font-weight:700;letter-spacing:.5px}
+.brand b{display:block;font-size:15px;letter-spacing:.3px;line-height:1.3}
+.brand .host{font-size:12px;color:var(--ink3);letter-spacing:.4px}
+.top .meta{font-size:12px;color:var(--ink3);letter-spacing:.3px;white-space:nowrap}
+
+main{padding:44px 0 8px}
+h1{margin:0;font-size:26px;letter-spacing:.2px;line-height:1.35}
+.lead{margin:10px 0 0;color:var(--ink2);max-width:720px}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.card{display:block;background:var(--paper);border:1px solid var(--line);
+  border-left:3px solid var(--acc);border-radius:3px;padding:20px 22px 16px;
+  color:inherit;transition:box-shadow .15s,border-color .15s,transform .15s}
+.card:hover{box-shadow:0 6px 20px rgba(20,30,45,.09);border-color:#c8d0d9;
+  border-left-color:var(--acc);transform:translateY(-1px)}
+.card .k{font:12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  color:var(--acc);letter-spacing:.4px}
+.card h2{margin:9px 0 6px;font-size:16px;letter-spacing:.2px}
+.card p{margin:0;font-size:13.5px;color:var(--ink2);min-height:44px}
+.card .foot{display:flex;justify-content:space-between;gap:12px;margin-top:14px;
+  padding-top:11px;border-top:1px solid var(--line2);font-size:12px;color:var(--ink3)}
+.card.muted{border-left-color:#c3cad2}
+.card.muted .k{color:var(--ink3)}
+
+.notes{margin:38px 0 0;background:var(--paper);border:1px solid var(--line);
+  border-radius:3px;padding:20px 24px 18px}
+.notes h3{margin:0 0 10px;font-size:13px;letter-spacing:.6px;color:var(--ink2);
+  text-transform:uppercase;font-weight:600}
+.notes ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
+.notes li{margin-bottom:6px}
+.notes code{font:12.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+  background:#f2f4f7;border:1px solid var(--line2);border-radius:2px;padding:2px 5px;color:var(--ink)}
+
+footer{margin-top:40px;padding:22px 0 40px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink3)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:760px){
+  .grid{grid-template-columns:1fr}
+  h1{font-size:22px}
+  main{padding-top:30px}
+  .top .meta{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo">ycgi</span>
+      <div>
+        <b>技术支持中心</b>
+        <span class="host">help.ycgi.top</span>
+      </div>
+    </div>
+    <div class="meta">静态文档站 ｜ 由 Git 仓库驱动发布</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>技术文档与测试报告</h1>
+  <p class="lead">下属各分区按独立子路径访问，内容与代码同仓库维护。当前收录 GNSS 射频测试与模块产品文档。</p>
+
+  <div class="grid">
+    <a class="card" href="/gnss/">
+      <div class="k">/gnss</div>
+      <h2>GNSS 射频与抗干扰</h2>
+      <p>双频分路模块的插入损耗、端口隔离、带内平坦度与频响判读。</p>
+      <div class="foot"><span>1 篇报告</span><span>更新 2026-12-04</span></div>
+    </a>
+    <a class="card muted" href="/mp/">
+      <div class="k">/mp</div>
+      <h2>MP 模块产品文档</h2>
+      <p>模块规格、接口定义与使用说明。该分区目录已就绪，文档待发布。</p>
+      <div class="foot"><span>暂无文档</span><span>目录已开通</span></div>
+    </a>
+  </div>
+
+  <section class="notes">
+    <h3>这个站怎么维护</h3>
+    <ul>
+      <li>新增一篇文档：把 HTML 与配图放进对应分区目录（如 <code>gnss/</code>），在分区首页 <code>index.html</code> 加一行链接。</li>
+      <li>新增一个子路径：仓库根目录新建同名文件夹并放 <code>index.html</code>，访问 <code>help.ycgi.top/新目录/</code> 即可，无需改控制台。</li>
+      <li>提交推送到 <code>main</code> 分支后自动触发部署，约数十秒生效；回滚就是还原上一次提交。</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ycgi · 技术支持中心</span>
+    <span>EdgeOne Makers ｜ GitHub 同步部署</span>
+  </div>
+</footer>
+
+</body>
+</html>

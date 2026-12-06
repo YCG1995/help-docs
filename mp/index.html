@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MP 模块产品文档 · ycgi 技术支持中心</title>
+<meta name="description" content="MP 模块产品文档分区：模块规格、接口定义与使用说明。">
+<style>
+:root{
+  --ink:#1a1d21; --ink2:#4a5158; --ink3:#7b848d;
+  --line:#d8dde3; --line2:#eaeef2;
+  --bg:#f4f5f7; --paper:#fff;
+  --acc:#0f5ba8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-top:13px;padding-bottom:13px;
+  font-size:12.5px;color:var(--ink3)}
+.top a{color:var(--ink3)}.top a:hover{color:var(--acc)}
+.top .sep{color:#c3cad2}
+main{padding:34px 0 0}
+.crumbline{font-size:12px;color:var(--ink3);letter-spacing:.3px}
+h1{margin:8px 0 0;font-size:24px;letter-spacing:.2px}
+.lead{margin:10px 0 0;color:var(--ink2);max-width:660px;font-size:14px}
+.empty{margin:28px 0 0;background:var(--paper);border:1px dashed var(--line);border-radius:3px;
+  padding:26px 24px;color:var(--ink2);font-size:14px}
+.empty b{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+.empty code{font:12.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;background:#f2f4f7;
+  border:1px solid var(--line2);border-radius:2px;padding:2px 5px;color:var(--ink)}
+.empty ol{margin:10px 0 0;padding-left:18px}
+.empty li{margin-bottom:5px}
+footer{margin-top:44px;padding:22px 0 40px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink3)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:760px){h1{font-size:21px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="/">技术支持中心</a><span class="sep">/</span><span>MP 模块产品文档</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumbline">分区 /mp</div>
+  <h1>MP 模块产品文档</h1>
+  <p class="lead">模块规格、端口定义、电气参数与使用维护说明的归档区。目录已开通，文档按下列约定发布。</p>
+
+  <div class="empty">
+    <b>该分区暂无已发布文档</b>
+    新增方式：把文档 HTML 与配图放进仓库 <code>mp/</code> 目录，提交推送即可访问 <code>help.ycgi.top/mp/文件名</code>。
+    <ol>
+      <li>图片放 <code>mp/assets/</code>，正文用相对路径引用，避免外链失效。</li>
+      <li>在本页 <code>index.html</code> 的列表里补一行入口。</li>
+      <li>推送 <code>main</code> 分支后自动部署。</li>
+    </ol>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ycgi · 技术支持中心</span>
+    <span><a href="/">返回首页</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
